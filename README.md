@@ -6,9 +6,9 @@
 
 | ФИО | Учебная группа | Роль | Профиль GitVerse | Личный вклад |
 | --- | --- | --- | --- | --- |
-| Сальманов Ислам Илзатович | ТОП-ИТ-26 (861-ТОП863) | Капитан команды · Backend & Architecture Lead | https://gitverse.ru/IslamS | Архитектура приложения, сервер на FastAPI, Pydantic-схемы, REST API эндпоинты, координация репозитория |
-| Ибатуллин Амир Рамилевич | ТОП-ИТ-26 (861-ТОП243) | Frontend & UI Developer | https://gitverse.ru/ | Адаптивная верстка `index.html`, система стилей `styles.css` (360/768/1440 px), светлая/тёмная темы, интеграция логотипа T2 |
-| Полонянкин Владимир Евгеньевич | ТОП-ИТ-26 (861-ТОП863) | Fullstack & Data Integration Developer | https://gitverse.ru/BednyBendy | Структурированные данные `data/*.json`, интерактивная фильтрация, модальные окна и Fetch API в `app.js` |
+| Сальманов Ислам Илзатович | ТОП-ИТ-26 (861-ТОП863) | Капитан команды · Backend & Architecture Lead | https://gitverse.ru/IslamS | Проектирование архитектуры приложения, проектирование JSON-структур данных (`team`, `skills`, `projects`) и координация репозитория |
+| Ибатуллин Амир Рамилевич | ТОП-ИТ-26 (861-ТОП243) | Frontend & UI Developer | https://gitverse.ru/Yooouuuq | Адаптивная верстка `index.html`, система стилей `styles.css` (360/768/1440 px), светлая/тёмная темы, интеграция логотипа T2 |
+| Полонянкин Владимир Евгеньевич | ТОП-ИТ-26 (861-ТОП863) | Fullstack & Data Integration Developer | https://gitverse.ru/BednyBendy | Разработка backend-сервера на FastAPI, Pydantic-схем, REST API эндпоинтов, реализация интерактивных фильтров, модальных окон и fetch-запросов в `app.js` |
 | Дудырев Павел Станиславович | ТОП-ИТ-26 (861-ТОП863) | DevOps & Infrastructure Engineer | https://gitverse.ru/pdudurev507 | Контейнеризация (`Dockerfile`, `.dockerignore`, `docker-compose.yml`), конфигурация Nginx/HTTPS и проверка сборки |
 | Задоркин Егор Артемович | ТОП-ИТ-26 (861-ТОП863) | QA Engineer & Technical Writer | https://gitverse.ru/egorzadork | Тестирование адаптивности и API, аудит ссылок и форм, оформление `README.md` и сценария видеопрезентации |
 
